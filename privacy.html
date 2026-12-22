@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>개인정보처리방침 | Use-Op</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --bg: #fffaf7;
+        --card: #ffffff;
+        --text: #222222;
+        --muted: #5c5c5c;
+        --accent: #d96b43;
+        --border: #eadfd9;
+      }
+      body {
+        margin: 0;
+        padding: 24px 16px;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans KR", "Noto Sans SC", "Noto Sans JP", sans-serif;
+        line-height: 1.7;
+        background: var(--bg);
+        color: var(--text);
+      }
+      main {
+        max-width: 820px;
+        margin: 0 auto;
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 14px;
+        padding: 28px 24px;
+        box-shadow: 0 6px 24px rgba(0, 0, 0, 0.04);
+      }
+      .topbar {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+        gap: 12px;
+        border-bottom: 2px solid var(--border);
+        padding-bottom: 12px;
+      }
+      h1 { margin: 0; font-size: 1.75rem; }
+      .lang-switch { display: flex; gap: 6px; flex-wrap: wrap; }
+      .lang-switch a {
+        text-decoration: none;
+        font-size: 0.88rem;
+        padding: 4px 10px;
+        border-radius: 999px;
+        border: 1px solid var(--border);
+        color: var(--muted);
+        background: #fffaf7;
+      }
+      .lang-switch a.active {
+        background: var(--accent);
+        border-color: var(--accent);
+        color: #ffffff;
+        font-weight: 600;
+      }
+      h2 { margin-top: 28px; font-size: 1.2rem; color: var(--accent); }
+      .meta, .note { color: var(--muted); font-size: 0.95rem; }
+      .note {
+        background: #fff4ee;
+        border-left: 4px solid var(--accent);
+        padding: 12px 14px;
+        border-radius: 6px;
+        margin-top: 16px;
+      }
+      ul { padding-left: 20px; }
+      footer {
+        margin-top: 32px;
+        padding-top: 16px;
+        border-top: 1px solid var(--border);
+        color: var(--muted);
+        font-size: 0.9rem;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div class="topbar">
+        <h1 id="title">개인정보처리방침</h1>
+        <nav class="lang-switch" aria-label="Language switcher">
+          <a href="?lang=ko" data-lang="ko">한국어</a>
+          <a href="?lang=en" data-lang="en">English</a>
+          <a href="?lang=zh" data-lang="zh">简体中文</a>
+          <a href="?lang=ja" data-lang="ja">日本語</a>
+        </nav>
+      </div>
+      <p class="meta" id="meta"></p>
+      <p id="intro"></p>
+      <h2 id="h1"></h2>
+      <ul id="list1"></ul>
+      <h2 id="h2"></h2>
+      <ul id="list2"></ul>
+      <div class="note" id="note"></div>
+      <h2 id="h3"></h2>
+      <ul id="list3"></ul>
+      <h2 id="h4"></h2>
+      <p id="contactP"></p>
+      <ul><li><strong id="contactLabel"></strong> <a href="mailto:useopcjjang@gmail.com">useopcjjang@gmail.com</a></li></ul>
+      <footer id="footer"></footer>
+    </main>
+    <script>
+      const I18N = {
+  "ko": {
+    "lang": "ko",
+    "pageTitle": "개인정보처리방침 | Use-Op",
+    "title": "개인정보처리방침",
+    "meta": "시행일자: <strong>2026-12-13</strong> | 최종 수정일: <strong>2026-12-22</strong> | 운영/개발: <strong>Use-Op (useop Kim)</strong>",
+    "intro": `<strong>Use-Op</strong>(운영자: <strong>useop Kim</strong>, 이하 "개발자")은 <strong>복숭아 팡!-숫자 합치기 퍼즐(Peach Pop! - Make 10 Puzzle)</strong>, <strong>오늘의 스도쿠(Daily Sudoku)</strong>, <strong>MailFlow</strong> 및 앞으로 <strong>Use-Op</strong> 이름으로 제공되는 게임 및 애플리케이션 서비스(이하 "서비스")를 이용하는 이용자의 개인정보와 기기 정보를 소중히 다루며 관련 법령 및 스토어 정책을 준수합니다.`,
+    "h1": "1. 처리하는 정보 및 저장 방식",
+    "items1": [
+      "<strong>별도 회원 서버 미운영:</strong> 개발자는 자체 회원 가입·로그인 서버를 운영하지 않으며, 저장 데이터에 이메일이나 실명 등 직접적인 개인식별정보를 수집·보관하지 않습니다.",
+      "<strong>기기 내 로컬 저장:</strong> 게임 진행 기록, 설정 값, 통계, 테마/옵션 상태 및 앱(MailFlow 등)의 로컬 캐시·규칙·일정 데이터는 이용자의 기기 저장소(예: Room DB, 설정 파일 등)에 저장됩니다.",
+      "<strong>GPGS / Firebase 실시간 대전 및 게스트 ID:</strong> 실시간 대전 기능이 포함된 서비스에서는 매칭·동기화를 위해 GPGS 식별자 또는 임시 게스트 ID가 처리될 수 있으며, 대전 시작·종료 시점 또는 게임 직후 세션 데이터 정리 로직이 동작합니다. 단, 인프라·보안 로그 및 SDK 정책에 따른 일부 기술적 기록은 별도 보관 기준을 따를 수 있습니다.",
+      "<strong>외부 메일·일정 계정 연동(해당 앱 한정):</strong> 사용자가 직접 연결한 메일/캘린더 계정은 기기에서 해당 서비스와 직접 통신하며, 인증 토큰·비밀번호는 기기 내 암호화 저장소로 관리됩니다.",
+      "<strong>AdMob 광고 전송 및 식별자:</strong> 시작 화면, 힌트 제공 등 광고 노출 시 Google AdMob SDK를 통해 광고 식별자(AD_ID), 기기/OS 정보, 대략적 위치, 앱 상호작용 및 진단 데이터가 Google 서버로 전송될 수 있습니다."
+    ],
+    "h2": "2. 정보의 이용 목적",
+    "items2": [
+      "플레이 이어하기, 설정 유지, 난이도·도전 기록, 로컬 일정·메일 관리 및 위젯 제공",
+      "인앱 결제 없이 무료 서비스를 유지하기 위한 광고 노출, 보상 제공, 부정클릭 방지 및 성과 측정",
+      "실시간 대전 동기화, 오류·비정상 종료(ANR/크래시) 개선 및 서비스 안정성 유지"
+    ],
+    "note": "<strong>안내:</strong> 채팅이나 음성 대화 등 이용자 간 직접 소통 기능은 제공되지 않으며, 인앱 결제(유료 구매·광고 제거 구매)는 사용하지 않습니다. 플랫폼 표시명(닉네임) 등은 화면 표시나 연동 목적 범위 내에서만 활용됩니다.",
+    "h3": "3. 보관, 삭제 및 이용자 선택권",
+    "items3": [
+      "기기 내 저장 데이터는 앱 내 데이터 삭제·계정 연동 해제 또는 앱 삭제를 통해 관리할 수 있으며, 연동 플랫폼 데이터의 관리·삭제는 해당 플랫폼 설정 및 정책을 따릅니다.",
+      "지역 및 규제에 따른 동의(UMP 등)가 필요한 경우 앱 내 설정의 개인정보/광고 설정 메뉴에서 동의 상태를 다시 확인하거나 변경할 수 있으며, 기기/Google 광고 설정에서 광고 맞춤 설정을 관리할 수 있습니다."
+    ],
+    "h4": "4. 방침 변경 및 문의처",
+    "contactP": "서비스 기능 추가, 다국어 지원 확대 또는 관련 법령·플랫폼 정책 변경에 따라 본 방침이 수정되는 경우 본 페이지를 통해 공지합니다. 개인정보 및 서비스 관련 문의는 아래 이메일로 연락해 주세요.",
+    "contactLabel": "문의 이메일:",
+    "footer": "가볍고 즐거운 경험을 만드는 개인 개발 브랜드(Use-Op) 개인정보처리방침입니다."
+  },
+  "en": {
+    "lang": "en",
+    "pageTitle": "Privacy Policy | Use-Op",
+    "title": "Privacy Policy",
+    "meta": "Effective Date: <strong>2026-12-13</strong> | Last Updated: <strong>2026-12-22</strong> | Operator/Developer: <strong>Use-Op (useop Kim)</strong>",
+    "intro": `<strong>Use-Op</strong> (operator: <strong>useop Kim</strong>, "Developer") respects the privacy and device information of users of <strong>Peach Pop! - Make 10 Puzzle</strong>, <strong>Daily Sudoku</strong>, <strong>MailFlow</strong>, and future games and applications released under <strong>Use-Op</strong> (the "Services"), and complies with applicable laws and store policies.`,
+    "h1": "1. Information Handled & Storage",
+    "items1": [
+      "<strong>No Developer Account Server:</strong> Developer does not operate a custom registration/login backend and does not collect or store direct personal identifiers such as email addresses or legal names on developer servers.",
+      "<strong>Local Device Storage:</strong> Game progress, settings, statistics, theme preferences, and local app data (such as MailFlow rules, caches, and schedules) are stored on the user's device (e.g., local DB and preferences).",
+      "<strong>GPGS / Firebase Real-Time Matches & Guest IDs:</strong> Services with real-time multiplayer may process a GPGS identifier or temporary guest ID for matchmaking and sync, with cleanup logic running at match start/end or right after gameplay. Some technical logs may remain per infrastructure, security, or SDK retention rules.",
+      "<strong>External Mail/Calendar Connections (Where Applicable):</strong> Accounts explicitly linked by the user communicate directly from the device with those providers, and credentials/tokens are kept in encrypted local storage.",
+      "<strong>AdMob Ad Transmission & Identifiers:</strong> When ads are shown (e.g., launch screens or hints), Google AdMob may transmit advertising IDs (AD_ID), device/OS details, coarse location, app interactions, and diagnostics to Google."
+    ],
+    "h2": "2. Purposes of Use",
+    "items2": [
+      "Saving progress, maintaining settings, tracking challenges, and supporting local mail/calendar/widget features",
+      "Delivering ads, rewards, fraud prevention, and measurement to keep Services free without in-app purchases",
+      "Synchronizing real-time matches, resolving ANRs/crashes, and maintaining stability"
+    ],
+    "note": "<strong>Notice:</strong> Direct user-to-user chat or voice features are not provided, and there are no in-app purchases (no paid upgrades or ad-removal purchases). Platform display names are used only for UI or integration purposes.",
+    "h3": "3. Retention, Deletion & User Choices",
+    "items3": [
+      "Local data can be managed or removed via in-app reset/unlinking or uninstalling the app; linked platform data follows each platform's settings and policies.",
+      "Where required by regional regulations (such as UMP consent), users can review or update consent in app privacy/ad settings and manage ad personalization in device or Google ad settings."
+    ],
+    "h4": "4. Policy Updates & Contact",
+    "contactP": "Updates resulting from new features, localization, laws, or platform policies will be posted on this page. For privacy or service inquiries, contact:",
+    "contactLabel": "Support Email:",
+    "footer": "Privacy Policy for Use-Op, an independent developer brand."
+  },
+  "zh": {
+    "lang": "zh-Hans",
+    "pageTitle": "隐私政策 | Use-Op",
+    "title": "隐私政策",
+    "meta": "生效日期：<strong>2026-12-13</strong> | 最后更新：<strong>2026-12-22</strong> | 运营/开发者：<strong>Use-Op (useop Kim)</strong>",
+    "intro": "<strong>Use-Op</strong>（运营者：<strong>useop Kim</strong>，以下简称“开发者”）重视<strong>Peach Pop! - Make 10 Puzzle</strong>、<strong>Daily Sudoku</strong>、<strong>MailFlow</strong> 以及未来以 <strong>Use-Op</strong> 名义提供的游戏与应用服务（以下简称“本服务”）用户的隐私与设备信息，并遵守相关法律法规及应用商店政策。",
+    "h1": "1. 处理的信息与存储方式",
+    "items1": [
+      "<strong>不运营自建账号服务器：</strong>开发者不架设独立的注册/登录服务器，也不会在开发者服务器上收集或保存邮箱、真实姓名等直接个人身份信息。",
+      "<strong>设备本地存储：</strong>游戏进度、设置、统计、主题选项以及应用本地数据（如 MailFlow 的规则、缓存与日程）保存在用户设备存储中（如本地数据库与配置文件）。",
+      "<strong>GPGS / Firebase 实时对战与访客 ID：</strong>包含实时对战的服务可能为匹配与同步处理 GPGS 标识符或临时访客 ID，并在对局开始/结束或结束后执行清理逻辑；但基础设施、安全日志及 SDK 策略可能保留部分技术记录。",
+      "<strong>外部邮件/日程账号关联（仅限相关应用）：</strong>用户主动关联的邮箱或日历账号由设备直接与对应服务通信，凭证与令牌保存在设备加密存储中。",
+      "<strong>AdMob 广告传输与标识符：</strong>在启动页、提示等场景展示广告时，Google AdMob SDK 可能向 Google 传输广告标识符（AD_ID）、设备/系统信息、粗略位置、应用交互与诊断数据。"
+    ],
+    "h2": "2. 信息使用目的",
+    "items2": [
+      "延续游玩进度、保留设置、记录挑战数据，以及提供本地日程/邮件与小组件功能",
+      "在无应用内购买的情况下，通过广告展示、奖励发放、防作弊与效果统计维持免费服务",
+      "同步实时对战状态、排查崩溃/无响应（ANR）并保障服务稳定"
+    ],
+    "note": "<strong>说明：</strong>本服务不提供聊天或语音等用户间直接交流功能，也不提供应用内购买（无付费解锁或去广告购买）。平台昵称仅用于界面展示或关联功能。",
+    "h3": "3. 保存、删除与用户选择",
+    "items3": [
+      "可通过应用内清除数据/解除关联或卸载应用管理本地数据；关联平台的数据管理与删除遵照相应平台设置与政策。",
+      "在适用地区法规需要同意（如 UMP）时，可在应用隐私/广告设置中重新确认或更改同意状态，也可在设备或 Google 广告设置中管理个性化广告。"
+    ],
+    "h4": "4. 政策变更与联系方式",
+    "contactP": "因功能扩充、多语言支持、法律法规或平台政策调整而修改本政策时，将在本页面公布。如有隐私或服务相关咨询，请联系：",
+    "contactLabel": "联系邮箱：",
+    "footer": "个人开发品牌 Use-Op 隐私政策。"
+  },
+  "ja": {
+    "lang": "ja",
+    "pageTitle": "プライバシーポリシー | Use-Op",
+    "title": "プライバシーポリシー",
+    "meta": "施行日：<strong>2026-12-13</strong> | 最終更新日：<strong>2026-12-22</strong> | 運営・開発：<strong>Use-Op (useop Kim)</strong>",
+    "intro": "<strong>Use-Op</strong>（運営者：<strong>useop Kim</strong>、以下「開発者」）は、<strong>Peach Pop! - Make 10 Puzzle</strong>、<strong>Daily Sudoku</strong>、<strong>MailFlow</strong>、および今後 <strong>Use-Op</strong> 名義で提供されるゲーム・アプリケーション（以下「本サービス」）における利用者のプライバシーと端末情報を尊重し、関連法令およびストアポリシーを遵守します。",
+    "h1": "1. 取り扱う情報と保存方法",
+    "items1": [
+      "<strong>独自会員サーバーの非運用：</strong>開発者は独自の会員登録・ログインサーバーを運用せず、メールアドレスや氏名などの直接的な個人識別情報を開発者サーバーに収集・保管しません。",
+      "<strong>端末内ローカル保存：</strong>進行状況、設定、統計、テーマ情報、およびアプリ内ローカルデータ（MailFlowのルール、キャッシュ、予定など）は端末ストレージ（ローカルDBや設定ファイル等）に保存されます。",
+      "<strong>GPGS / Firebase リアルタイム対戦・ゲストID：</strong>リアルタイム対戦機能ではマッチングや同期のためにGPGS識別子または一時ゲストIDが処理され、対戦開始・終了時や直後に整理ロジックが動作します。インフラ・セキュリティログやSDKポリシーにより一部の技術記録が残る場合があります。",
+      "<strong>外部メール・カレンダー連携（対象アプリのみ）：</strong>利用者が連携したアカウントは端末から各サービスへ直接通信し、認証情報・トークンは端末内の暗号化領域で管理されます。",
+      "<strong>AdMob 広告送信および識別子：</strong>起動画面やヒント利用時の広告表示に伴い、Google AdMob SDK を通じて広告ID（AD_ID）、端末/OS情報、おおよその位置情報、操作履歴、診断情報が Google に送信される場合があります。"
+    ],
+    "h2": "2. 利用目的",
+    "items2": [
+      "プレイ再開、設定維持、記録管理、ローカル予定・メール管理およびウィジェット提供",
+      "アプリ内課金なしで無料サービスを提供するための広告表示、報酬付与、不正防止、効果測定",
+      "リアルタイム対戦の同期、不具合・クラッシュ（ANR）改善、安定性維持"
+    ],
+    "note": "<strong>ご案内：</strong>チャットや音声通話などの利用者間直接コミュニケーション機能はなく、アプリ内課金（有料購入・広告削除購入）もありません。プラットフォーム表示名等は画面表示や連携範囲内でのみ利用します。",
+    "h3": "3. 保管・削除および利用者の選択",
+    "items3": [
+      "端末内データはアプリ内の削除・連携解除またはアンインストールで管理でき、連携プラットフォーム上のデータは各サービスの案内に従います。",
+      "地域規制により同意（UMP等）が必要な場合はアプリ内のプライバシー/広告設定から確認・変更でき、端末またはGoogleの広告設定からパーソナライズ広告を管理できます。"
+    ],
+    "h4": "4. 改定およびお問い合わせ",
+    "contactP": "機能追加、多言語対応、法令・ポリシー変更に伴い本ポリシーを改定する場合は本ページでお知らせします。お問い合わせは下記までご連絡ください。",
+    "contactLabel": "お問い合わせメール：",
+    "footer": "個人開発ブランド Use-Op のプライバシーポリシーです。"
+  }
+};
+      const SUPPORTED = ["ko", "en", "zh", "ja"];
+
+      function resolveLang() {
+        const params = new URLSearchParams(window.location.search);
+        const raw = (params.get("lang") || "").toLowerCase();
+        if (SUPPORTED.includes(raw)) return raw;
+        if (raw.startsWith("zh")) return "zh";
+        if (raw.startsWith("ja")) return "ja";
+        if (raw.startsWith("en")) return "en";
+        if (raw.startsWith("ko")) return "ko";
+        const nav = (navigator.language || "ko").toLowerCase();
+        if (nav.startsWith("en")) return "en";
+        if (nav.startsWith("zh")) return "zh";
+        if (nav.startsWith("ja")) return "ja";
+        return "ko";
+      }
+
+      function renderList(id, items) {
+        const el = document.getElementById(id);
+        el.innerHTML = items.map((item) => `<li>${item}</li>`).join("");
+      }
+
+      function applyLang(lang) {
+        const d = I18N[lang] || I18N.ko;
+        document.documentElement.lang = d.lang;
+        document.title = d.pageTitle;
+        document.getElementById("title").textContent = d.title;
+        document.getElementById("meta").innerHTML = d.meta;
+        document.getElementById("intro").innerHTML = d.intro;
+        document.getElementById("h1").textContent = d.h1;
+        renderList("list1", d.items1);
+        document.getElementById("h2").textContent = d.h2;
+        renderList("list2", d.items2);
+        document.getElementById("note").innerHTML = d.note;
+        document.getElementById("h3").textContent = d.h3;
+        renderList("list3", d.items3);
+        document.getElementById("h4").textContent = d.h4;
+        document.getElementById("contactP").textContent = d.contactP;
+        document.getElementById("contactLabel").textContent = d.contactLabel;
+        document.getElementById("footer").textContent = d.footer;
+
+        document.querySelectorAll(".lang-switch a").forEach((a) => {
+          a.classList.toggle("active", a.dataset.lang === lang);
+        });
+      }
+
+      const currentLang = resolveLang();
+      applyLang(currentLang);
+    </script>
+  </body>
+</html>
