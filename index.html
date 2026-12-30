@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="복숭아 팡!-숫자 합치기 퍼즐 (Peach Pop! - Make 10 Puzzle) by Use-Op" />
+    <title>복숭아 팡! (Peach Pop!) | Use-Op</title>
+    <link rel="icon" type="image/png" href="images/peach-pop.png" />
+    <style>
+      :root {
+        color-scheme: light;
+        --bg: #fffaf7;
+        --card: #ffffff;
+        --text: #222222;
+        --muted: #5c5c5c;
+        --accent: #d96b43;
+        --border: #eadfd9;
+      }
+      body {
+        margin: 0;
+        padding: 24px 16px;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans KR", "Noto Sans SC", "Noto Sans JP", sans-serif;
+        line-height: 1.7;
+        background: var(--bg);
+        color: var(--text);
+      }
+      main {
+        max-width: 820px;
+        margin: 0 auto;
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 14px;
+        padding: 28px 24px;
+        box-shadow: 0 6px 24px rgba(0, 0, 0, 0.04);
+      }
+      .topbar {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+        gap: 12px;
+        border-bottom: 2px solid var(--border);
+        padding-bottom: 12px;
+      }
+      h1 { margin: 0; font-size: 1.75rem; }
+      .lang-switch { display: flex; gap: 6px; flex-wrap: wrap; }
+      .lang-switch a {
+        text-decoration: none;
+        font-size: 0.88rem;
+        padding: 4px 10px;
+        border-radius: 999px;
+        border: 1px solid var(--border);
+        color: var(--muted);
+        background: #fffaf7;
+      }
+      .lang-switch a.active {
+        background: var(--accent);
+        border-color: var(--accent);
+        color: #ffffff;
+        font-weight: 600;
+      }
+      h2 { margin-top: 28px; font-size: 1.2rem; color: var(--accent); }
+      .meta, .note { color: var(--muted); font-size: 0.95rem; }
+      .note {
+        background: #fff4ee;
+        border-left: 4px solid var(--accent);
+        padding: 12px 14px;
+        border-radius: 6px;
+        margin-top: 16px;
+      }
+      ul, ol { padding-left: 20px; }
+      footer {
+        margin-top: 32px;
+        padding-top: 16px;
+        border-top: 1px solid var(--border);
+        color: var(--muted);
+        font-size: 0.9rem;
+      }
+      .hero { display: flex; gap: 20px; align-items: center; margin-top: 24px; }
+      .hero img { width: 112px; height: 112px; flex: none; }
+      .hero h2 { margin: 0; font-size: 1.4rem; }
+      .hero p { margin: 6px 0 0; }
+      .shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin-top: 20px; }
+      .shots img { width: 100%; height: auto; aspect-ratio: 16 / 9; border-radius: 10px; border: 1px solid var(--border); display: block; }
+      a { color: #a8461f; }
+      [hidden] { display: none !important; }
+      @media (max-width: 480px) { .hero { flex-direction: column; text-align: center; } }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div class="topbar">
+        <h1>Use-Op</h1>
+        <nav class="lang-switch" aria-label="Language switcher">
+          <a href="?lang=ko" data-lang="ko">한국어</a>
+          <a href="?lang=en" data-lang="en">English</a>
+        </nav>
+      </div>
+      <section data-section="ko" lang="ko">
+        <div class="hero">
+          <img src="images/peach-pop.png" alt="" width="256" height="256" />
+          <div>
+            <h2>복숭아 팡!-숫자 합치기 퍼즐</h2>
+            <p>숫자를 묶어 10을 만드는 퍼즐 게임입니다. Android에서 무료로 즐길 수 있으며 광고가 포함되고 인앱 결제는 없습니다.</p>
+          </div>
+        </div>
+        <div class="shots">
+          <img src="images/play-ko.jpg" alt="숫자를 묶는 게임 화면" width="960" height="540" />
+          <img src="images/versus-ko.jpg" alt="1:1 대전 화면" width="960" height="540" />
+          <img src="images/bigboard-ko.jpg" alt="큰 판 화면" width="960" height="540" />
+        </div>
+        <h2>주요 기능</h2>
+        <ul>
+          <li>합이 10이 되도록 숫자를 드래그해 지우는 초보·일반·고수 모드</li>
+          <li>목표 숫자를 8~15 중에서 고르는 비급 수련</li>
+          <li>다른 이용자와 겨루는 실시간 1:1 대전과 AI 대전</li>
+          <li>복숭아, 눈사람, 쿠키 테마와 한국어·영어 지원</li>
+        </ul>
+        <h2>Google 로그인을 사용하는 이유</h2>
+        <p>로그인은 선택 사항이며, 하지 않아도 게임을 할 수 있습니다. Google Play 게임으로 로그인하면 아래 기능에만 사용합니다.</p>
+        <ul>
+          <li>진행 기록 저장과 불러오기</li>
+          <li>순위표와 업적</li>
+          <li>대전 상대에게 보이는 표시 이름</li>
+        </ul>
+        <h2>안내</h2>
+        <ul>
+          <li><a href="privacy.html?lang=ko">개인정보처리방침</a></li>
+          <li><a href="privacy.html?lang=ko#data-deletion">데이터 삭제 요청</a></li>
+          <li><a href="terms.html?lang=ko">서비스 약관</a></li>
+          <li>문의: <a href="mailto:useopcjjang@gmail.com">useopcjjang@gmail.com</a></li>
+        </ul>
+        <footer>Use-Op · 운영/개발: useop Kim</footer>
+      </section>
+      <section data-section="en" lang="en" hidden>
+        <div class="hero">
+          <img src="images/peach-pop.png" alt="" width="256" height="256" />
+          <div>
+            <h2>Peach Pop! - Make 10 Puzzle</h2>
+            <p>A puzzle game about grouping numbers to make 10. Free on Android, with ads and no in-app purchases.</p>
+          </div>
+        </div>
+        <div class="shots">
+          <img src="images/play-en.jpg" alt="Grouping numbers on the board" width="960" height="540" />
+          <img src="images/versus-en.jpg" alt="1v1 match" width="960" height="540" />
+          <img src="images/bigboard-en.jpg" alt="Large board" width="960" height="540" />
+        </div>
+        <h2>Features</h2>
+        <ul>
+          <li>Beginner, Normal and Expert modes: drag over numbers that add up to 10 to clear them</li>
+          <li>Secret Art practice with a target number from 8 to 15</li>
+          <li>Real-time 1v1 matches and AI matches</li>
+          <li>Peach, snowman and cookie themes, in Korean and English</li>
+        </ul>
+        <h2>Why the game uses Google sign-in</h2>
+        <p>Signing in is optional and the game works without it. If you sign in with Google Play Games, it is used only for:</p>
+        <ul>
+          <li>Saving and restoring your progress</li>
+          <li>Leaderboards and achievements</li>
+          <li>The display name shown to your match opponent</li>
+        </ul>
+        <h2>Information</h2>
+        <ul>
+          <li><a href="privacy.html?lang=en">Privacy Policy</a></li>
+          <li><a href="privacy.html?lang=en#data-deletion">Request data deletion</a></li>
+          <li><a href="terms.html?lang=en">Terms of Service</a></li>
+          <li>Contact: <a href="mailto:useopcjjang@gmail.com">useopcjjang@gmail.com</a></li>
+        </ul>
+        <footer>Use-Op · Operator/Developer: useop Kim</footer>
+      </section>
+    </main>
+    <script>
+      const asked = new URLSearchParams(location.search).get("lang");
+      const lang = ["ko", "en"].includes(asked) ? asked : (navigator.language || "ko").toLowerCase().startsWith("ko") ? "ko" : "en";
+      document.documentElement.lang = lang;
+      document.querySelectorAll("[data-section]").forEach((s) => { s.hidden = s.dataset.section !== lang; });
+      document.querySelectorAll("[data-lang]").forEach((a) => a.classList.toggle("active", a.dataset.lang === lang));
+    </script>
+  </body>
+</html>
