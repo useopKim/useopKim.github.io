@@ -83,6 +83,15 @@
       .shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin-top: 20px; }
       .shots img { width: 100%; height: auto; aspect-ratio: 16 / 9; border-radius: 10px; border: 1px solid var(--border); display: block; }
       a { color: #a8461f; }
+      a.store {
+        display: inline-block;
+        padding: 8px 18px;
+        border-radius: 999px;
+        background: #b34a22;
+        color: #ffffff;
+        font-weight: 600;
+        text-decoration: none;
+      }
       [hidden] { display: none !important; }
       @media (max-width: 480px) { .hero { flex-direction: column; text-align: center; } }
     </style>
@@ -102,6 +111,7 @@
           <div>
             <h2>복숭아 팡!-숫자 합치기 퍼즐</h2>
             <p>숫자를 묶어 10을 만드는 퍼즐 게임입니다. Android에서 무료로 즐길 수 있으며 광고가 포함되고 인앱 결제는 없습니다.</p>
+            <p><a class="store" href="https://play.google.com/store/apps/details?id=com.useop.peachpuzzle&amp;hl=ko">Google Play에서 받기</a></p>
           </div>
         </div>
         <div class="shots">
@@ -138,6 +148,7 @@
           <div>
             <h2>Peach Pop! - Make 10 Puzzle</h2>
             <p>A puzzle game about grouping numbers to make 10. Free on Android, with ads and no in-app purchases.</p>
+            <p><a class="store" href="https://play.google.com/store/apps/details?id=com.useop.peachpuzzle&amp;hl=en">Get it on Google Play</a></p>
           </div>
         </div>
         <div class="shots">
