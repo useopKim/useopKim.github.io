@@ -100,6 +100,9 @@
       <p id="delP"></p>
       <ol id="delSteps"></ol>
       <ul id="delItems"></ul>
+      <h2 id="eu"></h2>
+      <p id="euP"></p>
+      <ul id="euItems"></ul>
       <h2 id="h4"></h2>
       <p id="contactP"></p>
       <ul><li><strong id="contactLabel"></strong> <a href="mailto:useop.support@gmail.com">useop.support@gmail.com</a></li></ul>
@@ -119,7 +122,7 @@
       "<strong>기기 내 로컬 저장:</strong> 게임 진행 기록, 설정 값, 통계, 테마/옵션 상태 및 앱(MailFlow 등)의 로컬 캐시·규칙·일정 데이터는 이용자의 기기 저장소(예: Room DB, 설정 파일 등)에 저장됩니다.",
       "<strong>실시간 대전 정보(GPGS / Firebase):</strong> 실시간 대전을 이용하면 매칭·동기화와 상대 표시를 위해 식별자(Google Play 게임 ID 또는 임의로 만든 게스트 ID), 표시 이름(Google Play 게임 표시 이름, 자동으로 만든 이름 또는 이용자가 직접 정한 이름), 점수·지운 칸 등 대전 기록, 접속 상태와 시각이 Google Firebase 서버로 전송·저장됩니다. <strong>표시 이름과 점수는 대전 상대에게 보입니다.</strong> 대전을 이용하지 않으면 이 정보는 대전 서버로 전송되지 않습니다.",
       "<strong>Google Play 게임 저장·순위표:</strong> Google Play 게임에 로그인하면 최고 점수, 진행 단계, 순위표 기록과 업적이 Google 서버에 저장되며, 순위표 기록은 이용자의 Google Play 게임 공개 설정에 따라 다른 이용자에게 보일 수 있습니다.",
-      "<strong>이용 통계(Firebase Analytics):</strong> Firebase 분석 도구가 포함된 서비스에서는 앱 실행·이용 시간 등 앱 상호작용, 앱 인스턴스 ID·광고 식별자, 기기/OS 정보와 대략적 위치가 자동으로 수집되어 Google 서버로 전송될 수 있습니다.",
+      "<strong>이용 통계(Firebase Analytics):</strong> Firebase 분석 도구가 포함된 서비스에서는 앱 실행·이용 시간 등 앱 상호작용, 앱 인스턴스 ID·광고 식별자, 기기/OS 정보와 대략적 위치가 자동으로 수집되어 Google 서버로 전송될 수 있습니다. 유럽에서의 처리는 <a href='#eu'>5번 항목</a>을 확인해 주세요.",
       "<strong>외부 메일·일정 계정 연동(해당 앱 한정):</strong> 사용자가 직접 연결한 메일/캘린더 계정은 기기에서 해당 서비스와 직접 통신하며, 인증 토큰·비밀번호는 기기 내 암호화 저장소로 관리됩니다.",
       "<strong>AdMob 광고 전송 및 식별자:</strong> 시작 화면, 힌트 제공 등 광고 노출 시 Google AdMob SDK를 통해 광고 식별자(AD_ID), 기기/OS 정보, 대략적 위치, 앱 상호작용 및 진단 데이터가 Google 서버로 전송될 수 있습니다.",
       "<strong>문의 메일:</strong> 앱의 '문의하기'를 누르면 이용자의 메일 앱이 열립니다. 이용자가 메일을 직접 보낸 경우에만 이메일 주소, 제목과 내용, 앱 버전, 기기 모델, OS 버전, 화면 크기와 첨부한 게임 화면 이미지를 받습니다. 화면 이미지에는 표시 이름이나 점수가 보일 수 있으며, 보내기 전에 첨부를 끄거나 내용을 고칠 수 있습니다. 메일은 Google Gmail로 받습니다."
@@ -137,7 +140,7 @@
       "기기 내 저장 데이터는 앱 삭제, 기기 설정의 앱 데이터 삭제 또는 앱에서 제공하는 삭제·연동 해제 기능으로 관리할 수 있으며, 연동 플랫폼 데이터의 관리·삭제는 해당 플랫폼 설정 및 정책을 따릅니다.",
       "<strong>대전 정보의 보관:</strong> 대전 기록은 대전이 끝난 뒤 보관 목적으로 쓰지 않으며, 이후 다른 이용자가 대전을 시작할 때 오래된 기록부터 자동으로 삭제됩니다. 따라서 이용 상황에 따라 일정 기간 남아 있을 수 있습니다.",
       "<strong>삭제 요청:</strong> 서버에 남은 대전 정보의 삭제 방법은 아래 <a href='#data-deletion'>4. 데이터 삭제 요청</a>을 확인해 주세요.",
-      "지역 및 규제에 따른 동의(UMP 등)가 필요한 경우 앱 내 설정의 개인정보/광고 설정 메뉴에서 동의 상태를 다시 확인하거나 변경할 수 있으며, 기기/Google 광고 설정에서 광고 맞춤 설정을 관리할 수 있습니다.",
+      "지역 및 규제에 따른 동의(UMP 등)가 필요한 경우 앱 설정의 '광고 동의 변경' 메뉴에서 동의 상태를 다시 확인하거나 변경할 수 있으며, 기기/Google 광고 설정에서 광고 맞춤 설정을 관리할 수 있습니다.",
       "<strong>문의 메일의 보관:</strong> 답변을 마친 날부터 최대 1년간 보관한 뒤 삭제합니다. 그 전이라도 메일로 요청하면 삭제합니다."
     ],
     "hDel": "4. 데이터 삭제 요청",
@@ -153,7 +156,21 @@
       "<strong>직접 삭제하는 정보:</strong> 기기에 저장된 기록과 설정은 앱을 삭제하거나 기기 설정에서 앱 데이터를 지우면 삭제됩니다. Google Play 게임의 저장 데이터·순위표·업적은 직접 삭제할 때까지 남으며, Google Play 게임 앱의 설정에서 삭제할 수 있습니다.",
       "<strong>요청해도 남는 정보와 기간:</strong> 분석·광고 데이터는 표시 이름이나 게스트 ID와 연결되어 있지 않아 요청한 분의 것을 찾아 지울 수 없습니다. Firebase Analytics의 이용자 단위 데이터는 마지막 이용 후 최대 14개월 보관한 뒤 자동 삭제되고, 개인을 구분하지 않는 통계는 더 오래 남을 수 있습니다. 광고 데이터는 <a href='https://policies.google.com/technologies/retention'>Google의 데이터 보관 정책</a>에 따라 보관됩니다. 기기의 광고 설정에서 광고 ID를 삭제하거나 재설정할 수 있습니다."
     ],
-    "h4": "5. 방침 변경 및 문의처",
+    "hEu": "5. 유럽 이용자를 위한 안내 (GDPR)",
+    "euP": "유럽경제지역(EEA), 영국, 스위스의 <strong>복숭아 팡!-숫자 합치기 퍼즐</strong> 이용자에게는 아래 내용이 함께 적용됩니다.",
+    "euItems": [
+      "<strong>개인정보 처리 책임자:</strong> Use-Op (useop Kim, 대한민국), <a href='mailto:useop.support@gmail.com'>useop.support@gmail.com</a>",
+      "<strong>광고(동의, GDPR 제6조 1항 a):</strong> 앱을 처음 켜면 Google의 동의 창이 표시됩니다. 광고 식별자와 기기 정보는 동의한 범위에서만 광고에 사용합니다. 거절하면 광고를 요청하지 않으며, 게임은 그대로 이용할 수 있습니다. 다만 광고를 보고 힌트를 더 받는 기능은 쓸 수 없습니다. 광고 협력사 목록은 동의 창에서 볼 수 있습니다.",
+      "<strong>이용 통계:</strong> 유럽에서는 Firebase Analytics 수집을 켜지 않습니다.",
+      "<strong>온라인 대전·Google Play 게임 기능(계약 이행, 제6조 1항 b):</strong> 이용자가 선택한 온라인 대전, 로그인, 저장, 순위표를 제공하는 데 필요한 정보만 처리합니다.",
+      "<strong>문의 답변·서비스 안정과 부정 이용 방지(정당한 이익, 제6조 1항 f):</strong> 문의에 답하고 오류를 고치며 서비스를 안전하게 유지하기 위해 처리합니다.",
+      "<strong>받는 곳과 국외 이전:</strong> 정보는 Google(Firebase, AdMob, Play 게임, Gmail)이 처리하며, 대전 정보는 싱가포르의 서버에 저장됩니다. 다른 나라의 Google 서버에서도 처리될 수 있습니다. 이전 보호 조치는 <a href='https://policies.google.com/privacy/frameworks'>Google의 안내</a>에서, Google의 광고 정보 이용 방식은 <a href='https://policies.google.com/technologies/partner-sites'>이 페이지</a>에서 확인할 수 있습니다.",
+      "<strong>동의 철회:</strong> 앱 <strong>설정 &gt; 광고 동의 변경</strong>에서 언제든지 바꾸거나 철회할 수 있습니다. 철회하기 전의 처리에는 영향을 주지 않습니다.",
+      "<strong>이용자의 권리:</strong> 열람, 정정, 삭제, 처리 제한, 이동을 요청하거나 처리에 반대할 수 있습니다. <a href='mailto:useop.support@gmail.com'>useop.support@gmail.com</a>로 요청하면 한 달 이내에 답변합니다. 거주 국가의 <a href='https://www.edpb.europa.eu/about-edpb/about-edpb/members_en'>개인정보 감독기관</a>에 민원을 제기할 수도 있습니다.",
+      "<strong>어린 이용자:</strong> 스스로 동의할 수 있는 나이(나라에 따라 만 13~16세)보다 어리면 보호자가 동의 창의 선택을 해 주세요.",
+      "<strong>자동화된 결정:</strong> 이용자에게 법적 효과나 그에 준하는 중대한 영향을 주는 자동화된 결정은 하지 않습니다."
+    ],
+    "h4": "6. 방침 변경 및 문의처",
     "contactP": "서비스 기능 추가, 다국어 지원 확대 또는 관련 법령·플랫폼 정책 변경에 따라 본 방침이 수정되는 경우 본 페이지를 통해 공지합니다. 개인정보 및 서비스 관련 문의는 아래 이메일로 연락해 주세요.",
     "contactLabel": "문의 이메일:",
     "footer": "가볍고 즐거운 경험을 만드는 개인 개발 브랜드(Use-Op) 개인정보처리방침입니다."
@@ -170,7 +187,7 @@
       "<strong>Local Device Storage:</strong> Game progress, settings, statistics, theme preferences, and local app data (such as MailFlow rules, caches, and schedules) are stored on the user's device (e.g., local DB and preferences).",
       "<strong>Real-Time Match Data (GPGS / Firebase):</strong> When you play a real-time match, an identifier (Google Play Games ID or a randomly generated guest ID), a display name (your Google Play Games name, an automatically generated name, or a name you choose), match records such as score and cleared cells, and connection status and times are sent to and stored on Google Firebase servers for matchmaking, sync, and showing you to your opponent. <strong>Your display name and score are visible to your opponent.</strong> This information is not sent to the match server if you do not play matches.",
       "<strong>Google Play Games Saves & Leaderboards:</strong> If you sign in to Google Play Games, your best score, progress, leaderboard entries, and achievements are stored on Google servers. Leaderboard entries may be visible to others depending on your Google Play Games privacy settings.",
-      "<strong>Usage Statistics (Firebase Analytics):</strong> Services that include Firebase Analytics may automatically collect and send to Google app interactions such as launches and time spent, an app instance ID and advertising ID, device/OS details, and coarse location.",
+      "<strong>Usage Statistics (Firebase Analytics):</strong> Services that include Firebase Analytics may automatically collect and send to Google app interactions such as launches and time spent, an app instance ID and advertising ID, device/OS details, and coarse location. For Europe, see <a href='#eu'>section 5</a>.",
       "<strong>External Mail/Calendar Connections (Where Applicable):</strong> Accounts explicitly linked by the user communicate directly from the device with those providers, and credentials/tokens are kept in encrypted local storage.",
       "<strong>AdMob Ad Transmission & Identifiers:</strong> When ads are shown (e.g., launch screens or hints), Google AdMob may transmit advertising IDs (AD_ID), device/OS details, coarse location, app interactions, and diagnostics to Google.",
       "<strong>Inquiry Emails:</strong> Tapping 'Contact us' in the app opens your own mail app. Only if you send the email do we receive your email address, the subject and message, app version, device model, OS version, screen size, and any attached game screenshot. A screenshot may show your display name or score; you can turn off the attachment or edit the text before sending. Emails are received through Google Gmail."
@@ -188,7 +205,7 @@
       "Local data can be managed or removed by uninstalling the app, clearing app data in device settings, or using the deletion/unlinking features an app provides; linked platform data follows each platform's settings and policies.",
       "<strong>Match Data Retention:</strong> Match records are not kept for later use once a match ends. The oldest records are deleted automatically when other users start matches, so a record may remain for some time depending on activity.",
       "<strong>Deletion Requests:</strong> For how to delete match data remaining on the server, see <a href='#data-deletion'>4. Data Deletion Requests</a> below.",
-      "Where required by regional regulations (such as UMP consent), users can review or update consent in app privacy/ad settings and manage ad personalization in device or Google ad settings.",
+      "Where required by regional regulations (such as UMP consent), users can review or update consent under 'Ad consent' in the app settings and manage ad personalization in device or Google ad settings.",
       "<strong>Inquiry Email Retention:</strong> Inquiry emails are kept for up to one year after we finish replying and are then deleted. You can ask us by email to delete them sooner."
     ],
     "hDel": "4. Data Deletion Requests",
@@ -204,7 +221,21 @@
       "<strong>Data you delete yourself:</strong> records and settings on your device are deleted when you uninstall the app or clear its data in device settings. Google Play Games saves, leaderboard entries, and achievements remain until you delete them in the Google Play Games app settings.",
       "<strong>Data that remains, and for how long:</strong> analytics and advertising data is not linked to your display name or guest ID, so we cannot locate and delete it for an individual request. User-level Firebase Analytics data is kept for up to 14 months after your last use and then deleted automatically; statistics that do not distinguish individuals may be kept longer. Advertising data is kept under <a href='https://policies.google.com/technologies/retention'>Google’s data retention policy</a>. You can delete or reset your advertising ID in your device's ad settings."
     ],
-    "h4": "5. Policy Updates & Contact",
+    "hEu": "5. Information for Users in Europe (GDPR)",
+    "euP": "The following also applies to users of <strong>Peach Pop! - Make 10 Puzzle</strong> in the European Economic Area (EEA), the United Kingdom, and Switzerland.",
+    "euItems": [
+      "<strong>Data controller:</strong> Use-Op (useop Kim, Republic of Korea), <a href='mailto:useop.support@gmail.com'>useop.support@gmail.com</a>",
+      "<strong>Advertising (consent, Art. 6(1)(a) GDPR):</strong> Google's consent message appears when you first open the app. Your advertising ID and device information are used for ads only to the extent you agree. If you decline, the app does not request ads and you can keep playing, but you cannot watch an ad to get more hints. The consent message lists the ad partners.",
+      "<strong>Usage statistics:</strong> Firebase Analytics collection is not turned on in Europe.",
+      "<strong>Online matches and Google Play Games features (contract, Art. 6(1)(b)):</strong> we process only what is needed to provide the online matches, sign-in, saves, and leaderboards you choose to use.",
+      "<strong>Support, stability, and abuse prevention (legitimate interests, Art. 6(1)(f)):</strong> we process information to answer inquiries, fix errors, and keep the service secure.",
+      "<strong>Recipients and international transfers:</strong> information is processed by Google (Firebase, AdMob, Play Games, Gmail). Match data is stored on a server in Singapore, and Google may process information on servers in other countries. See <a href='https://policies.google.com/privacy/frameworks'>Google's transfer frameworks</a> for the safeguards used and <a href='https://policies.google.com/technologies/partner-sites'>this page</a> for how Google uses information for ads.",
+      "<strong>Withdrawing consent:</strong> you can change or withdraw your consent at any time in the app under <strong>Settings &gt; Ad consent</strong>. This does not affect processing that took place before you withdrew it.",
+      "<strong>Your rights:</strong> you can request access, correction, deletion, restriction, or portability of your data, or object to its processing. Email <a href='mailto:useop.support@gmail.com'>useop.support@gmail.com</a> and we will reply within one month. You can also complain to <a href='https://www.edpb.europa.eu/about-edpb/about-edpb/members_en'>the data protection authority</a> in your country.",
+      "<strong>Younger users:</strong> if you are below the age at which you can give consent yourself (13 to 16, depending on the country), please have a parent or guardian make the choice in the consent message.",
+      "<strong>Automated decisions:</strong> we do not make automated decisions that have legal or similarly significant effects on you."
+    ],
+    "h4": "6. Policy Updates & Contact",
     "contactP": "Updates resulting from new features, localization, laws, or platform policies will be posted on this page. For privacy or service inquiries, contact:",
     "contactLabel": "Support Email:",
     "footer": "Privacy Policy for Use-Op, an independent developer brand."
@@ -254,7 +285,21 @@
       "<strong>由用户自行删除的信息：</strong>卸载应用或在设备设置中清除应用数据后，设备上的记录和设置会被删除。Google Play 游戏的存档、排行榜记录和成就会保留至用户自行删除为止，可在 Google Play 游戏应用的设置中删除。",
       "<strong>提出请求后仍会保留的信息及期限：</strong>分析和广告数据未与显示名称或访客 ID 关联，因此无法针对个人请求查找并删除。Firebase Analytics 的用户级数据在最后一次使用后最长保存 14 个月，之后自动删除；不区分个人的统计数据可能保存更久。广告数据按照 <a href='https://policies.google.com/technologies/retention'>Google 的数据保留政策</a>保存。您可以在设备的广告设置中删除或重置广告 ID。"
     ],
-    "h4": "5. 政策变更与联系方式",
+    "hEu": "5. 致欧洲用户（GDPR）",
+    "euP": "以下内容同时适用于欧洲经济区（EEA）、英国和瑞士的 <strong>Peach Pop! - Make 10 Puzzle</strong> 用户。",
+    "euItems": [
+      "<strong>数据控制者：</strong>Use-Op（useop Kim，韩国），<a href='mailto:useop.support@gmail.com'>useop.support@gmail.com</a>",
+      "<strong>广告（同意，GDPR 第6条第1款a项）：</strong>首次打开应用时会显示 Google 的同意窗口。仅在您同意的范围内将广告标识符和设备信息用于广告。如您拒绝，应用不会请求广告，您仍可继续游戏，但无法通过观看广告获得更多提示。广告合作伙伴列表可在同意窗口中查看。",
+      "<strong>使用统计：</strong>在欧洲不会开启 Firebase Analytics 收集。",
+      "<strong>在线对战与 Google Play 游戏功能（履行合同，第6条第1款b项）：</strong>仅处理为提供您选择使用的在线对战、登录、存档和排行榜所需的信息。",
+      "<strong>咨询回复、服务稳定与防止滥用（合法利益，第6条第1款f项）：</strong>为回复咨询、修复错误并保障服务安全而处理信息。",
+      "<strong>接收方与跨境传输：</strong>信息由 Google（Firebase、AdMob、Play 游戏、Gmail）处理。对战信息保存在新加坡的服务器上，Google 也可能在其他国家的服务器上处理信息。传输保障措施请参阅 <a href='https://policies.google.com/privacy/frameworks'>Google 的说明</a>，Google 如何将信息用于广告请参阅<a href='https://policies.google.com/technologies/partner-sites'>此页面</a>。",
+      "<strong>撤回同意：</strong>您可随时在应用的<strong>设置 &gt; 广告同意（Settings &gt; Ad consent）</strong>中更改或撤回同意。撤回不影响此前的处理。",
+      "<strong>您的权利：</strong>您可以请求访问、更正、删除、限制处理或转移您的数据，也可以反对处理。请发送邮件至 <a href='mailto:useop.support@gmail.com'>useop.support@gmail.com</a>，我们会在一个月内答复。您也可以向所在国家的<a href='https://www.edpb.europa.eu/about-edpb/about-edpb/members_en'>数据保护机构</a>投诉。",
+      "<strong>未成年用户：</strong>如您未达到可自行同意的年龄（因国家而异，13至16岁），请由父母或监护人在同意窗口中作出选择。",
+      "<strong>自动化决策：</strong>我们不会作出对您产生法律效力或类似重大影响的自动化决策。"
+    ],
+    "h4": "6. 政策变更与联系方式",
     "contactP": "因功能扩充、多语言支持、法律法规或平台政策调整而修改本政策时，将在本页面公布。如有隐私或服务相关咨询，请联系：",
     "contactLabel": "联系邮箱：",
     "footer": "个人开发品牌 Use-Op 隐私政策。"
@@ -304,7 +349,21 @@
       "<strong>ご自身で削除する情報：</strong>端末内の記録と設定は、アプリのアンインストール、または端末設定でのアプリデータ消去により削除されます。Google Play ゲームのセーブデータ、ランキング記録、実績は、ご自身で削除するまで残り、Google Play ゲームアプリの設定から削除できます。",
       "<strong>ご依頼後も残る情報と期間：</strong>分析・広告データは表示名やゲストIDと結び付いていないため、個別のご依頼に応じて特定し削除することができません。Firebase Analytics の利用者単位のデータは最後のご利用から最長14か月保管された後に自動削除され、個人を区別しない統計はそれより長く残る場合があります。広告データは <a href='https://policies.google.com/technologies/retention'>Google のデータ保持ポリシー</a>に従って保管されます。端末の広告設定から広告IDを削除またはリセットできます。"
     ],
-    "h4": "5. 改定およびお問い合わせ",
+    "hEu": "5. ヨーロッパの利用者の方へ（GDPR）",
+    "euP": "欧州経済領域（EEA）、英国、スイスで <strong>Peach Pop! - Make 10 Puzzle</strong> を利用される方には、以下の内容もあわせて適用されます。",
+    "euItems": [
+      "<strong>データ管理者：</strong>Use-Op（useop Kim、大韓民国）、<a href='mailto:useop.support@gmail.com'>useop.support@gmail.com</a>",
+      "<strong>広告（同意、GDPR 第6条1項a）：</strong>アプリを初めて開くと Google の同意画面が表示されます。広告IDと端末情報は、同意された範囲でのみ広告に使用します。拒否した場合は広告をリクエストせず、ゲームはそのまま利用できますが、広告を見てヒントを追加する機能は利用できません。広告パートナーの一覧は同意画面で確認できます。",
+      "<strong>利用統計：</strong>ヨーロッパでは Firebase Analytics の収集を有効にしません。",
+      "<strong>オンライン対戦・Google Play ゲームの機能（契約の履行、第6条1項b）：</strong>利用者が選んだオンライン対戦、ログイン、セーブ、ランキングの提供に必要な情報のみを処理します。",
+      "<strong>お問い合わせ対応・安定性の維持・不正利用の防止（正当な利益、第6条1項f）：</strong>お問い合わせへの回答、不具合の修正、サービスの安全維持のために処理します。",
+      "<strong>提供先と国外移転：</strong>情報は Google（Firebase、AdMob、Play ゲーム、Gmail）が処理します。対戦情報はシンガポールのサーバーに保存され、他の国の Google サーバーで処理される場合もあります。移転の保護措置は <a href='https://policies.google.com/privacy/frameworks'>Google の案内</a>、広告での情報の使われ方は<a href='https://policies.google.com/technologies/partner-sites'>こちらのページ</a>をご確認ください。",
+      "<strong>同意の撤回：</strong>アプリの<strong>設定 &gt; 広告の同意（Settings &gt; Ad consent）</strong>からいつでも変更・撤回できます。撤回前の処理には影響しません。",
+      "<strong>利用者の権利：</strong>データの開示、訂正、削除、処理の制限、移転を求めること、および処理に異議を述べることができます。<a href='mailto:useop.support@gmail.com'>useop.support@gmail.com</a> までご連絡いただければ、1か月以内に回答します。お住まいの国の<a href='https://www.edpb.europa.eu/about-edpb/about-edpb/members_en'>データ保護機関</a>に苦情を申し立てることもできます。",
+      "<strong>若い利用者の方へ：</strong>ご自身で同意できる年齢（国により13～16歳）に達していない場合は、保護者の方が同意画面で選択してください。",
+      "<strong>自動化された意思決定：</strong>利用者に法的効果またはそれに準ずる重大な影響を与える自動化された意思決定は行いません。"
+    ],
+    "h4": "6. 改定およびお問い合わせ",
     "contactP": "機能追加、多言語対応、法令・ポリシー変更に伴い本ポリシーを改定する場合は本ページでお知らせします。お問い合わせは下記までご連絡ください。",
     "contactLabel": "お問い合わせメール：",
     "footer": "個人開発ブランド Use-Op のプライバシーポリシーです。"
@@ -320,11 +379,11 @@
         if (raw.startsWith("ja")) return "ja";
         if (raw.startsWith("en")) return "en";
         if (raw.startsWith("ko")) return "ko";
-        const nav = (navigator.language || "ko").toLowerCase();
-        if (nav.startsWith("en")) return "en";
+        const nav = (navigator.language || "en").toLowerCase();
+        if (nav.startsWith("ko")) return "ko";
         if (nav.startsWith("zh")) return "zh";
         if (nav.startsWith("ja")) return "ja";
-        return "ko";
+        return "en";
       }
 
       function renderList(id, items) {
@@ -350,6 +409,9 @@
         document.getElementById("delP").innerHTML = d.delP;
         renderList("delSteps", d.delSteps);
         renderList("delItems", d.delItems);
+        document.getElementById("eu").textContent = d.hEu;
+        document.getElementById("euP").innerHTML = d.euP;
+        renderList("euItems", d.euItems);
         document.getElementById("h4").textContent = d.h4;
         document.getElementById("contactP").textContent = d.contactP;
         document.getElementById("contactLabel").textContent = d.contactLabel;
