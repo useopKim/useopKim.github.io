@@ -1,3 +1,21 @@
 {
-  "apps": []
+  "apps": [
+    {
+      "id": "com.useop.peachpuzzle",
+      "icon": "images/peach-pop.png",
+      "released": true,
+      "name": {
+        "ko": "복숭아 팡!",
+        "en": "Peach Pop!"
+      },
+      "desc": {
+        "ko": "숫자를 묶어 10을 만들면 팡! 매일 새로운 판에 도전하고 친구와 1:1 대전도 즐겨 보세요.",
+        "en": "Group numbers that add up to 10 and pop! Try a new board every day or battle a friend 1 vs 1."
+      },
+      "countries": {
+        "ko": "대한민국, 호주, 뉴질랜드",
+        "en": "South Korea, Australia, New Zealand"
+      }
+    }
+  ]
 }
