@@ -6,15 +6,33 @@
       "released": true,
       "name": {
         "ko": "복숭아 팡!",
-        "en": "Peach Pop!"
+        "en": "Peach Pop!",
+        "fr": "Peach Pop!",
+        "ja": "Peach Pop!",
+        "zhHant": "Peach Pop!",
+        "zhHans": "Peach Pop!",
+        "zhTW": "Peach Pop!",
+        "zh": "Peach Pop!"
       },
       "desc": {
         "ko": "숫자를 묶어 10을 만들면 팡! 매일 새로운 판에 도전하고 친구와 1:1 대전도 즐겨 보세요.",
-        "en": "Group numbers that add up to 10 and pop! Try a new board every day or battle a friend 1 vs 1."
+        "en": "Group numbers that add up to 10 and pop! Try a new board every day or battle a friend 1 vs 1.",
+        "fr": "Regroupez des nombres pour faire 10! Une nouvelle grille chaque jour et des duels entre amis.",
+        "ja": "数字をまとめて10をつくるとポン！毎日新しい盤面に挑戦したり、友だちと1対1で対戦したり。",
+        "zhHant": "把數字湊成 10 就會啵一聲消除！每天挑戰新的一局，也能和朋友 1 對 1 對戰。",
+        "zhHans": "把数字凑成 10 就会啵一声消除！每天挑战新的一局，也能和朋友 1 对 1 对战。",
+        "zhTW": "把數字湊成 10 就會啵一聲消除！每天挑戰新的一局，也能和朋友 1 對 1 對戰。",
+        "zh": "把数字凑成 10 就会啵一声消除！每天挑战新的一局，也能和朋友 1 对 1 对战。"
       },
       "countries": {
-        "ko": "대한민국, 호주, 뉴질랜드",
-        "en": "South Korea, Australia, New Zealand"
+        "ko": "대한민국, 호주, 뉴질랜드, 캐나다, 싱가포르, 일본, 홍콩, 마카오",
+        "en": "South Korea, Australia, New Zealand, Canada, Singapore, Japan, Hong Kong, Macau",
+        "fr": "Corée du Sud, Australie, Nouvelle-Zélande, Canada, Singapour, Japon, Hong Kong, Macao",
+        "ja": "韓国、オーストラリア、ニュージーランド、カナダ、シンガポール、日本、香港、マカオ",
+        "zhHant": "韓國、澳洲、紐西蘭、加拿大、新加坡、日本、香港、澳門",
+        "zhHans": "韩国、澳大利亚、新西兰、加拿大、新加坡、日本、中国香港、中国澳门",
+        "zhTW": "韓國、澳洲、紐西蘭、加拿大、新加坡、日本、香港、澳門",
+        "zh": "韩国、澳大利亚、新西兰、加拿大、新加坡、日本、中国香港、中国澳门"
       }
     }
   ]
